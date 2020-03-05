@@ -1,5 +1,4 @@
-# MKS RUMBA32
-## Feature
+# Feature
  - CPU is STM32F446VET6,180MHZ...
  - MKS RUMBA32 hardware change base on Aus3d rumba32;
  - Support connect MKS TFT by AUX-1...
@@ -7,10 +6,10 @@
  - Support MKS TMC2208/2209 uart mode and TMC2130 spi mode(Marlin firmware need fix...)
  - Support platformio build and upload firmware online...
  
-## How to build and upload marlin2.0 firmware for MKS RUMBA32
+# How to build and upload marlin2.0 firmware for MKS RUMBA32
 MKS RUMBA32 build and upload marlin2.0 can use platformio, how to do it? Please see the following tutorial.
 
-### MKS RUMBA32 bootloader drive install
+## MKS RUMBA32 bootloader drive install
  - USB connect MKS RUMBA32, press and hold the "BOOT" button, then press the "RESET" light strip for more than 1S, release "RESET", and then release "BOOT". The motherboard enters DFU mode.
  ![1_connect_board](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/1_connect_board.png "1_connect_board")
  - We need to show STM32 BOOTLOADER installation failed
@@ -21,7 +20,7 @@ MKS RUMBA32 build and upload marlin2.0 can use platformio, how to do it? Please 
  ![4_install_ok_1](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/4_install_ok_1.png "4_install_ok_1")
  ![4_install_ok_2](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/4_install_ok_2.png "4_install_ok_2")
  
-### Build and upload marlin2.0 firmware
+## Build and upload marlin2.0 firmware
  - Open marlin2.0 project(need download mks github rumba32 path marlin firmware)
  ![5_open_project](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/5_open_project.png "5_open_project")
  - Platformio.ini set as mks_rumba32 and configuration.h set board 
@@ -33,11 +32,11 @@ MKS RUMBA32 build and upload marlin2.0 can use platformio, how to do it? Please 
  - Second, upload firmware
  [7_build_upload](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/7_build_upload.png "7_build_upload")
 
-### MKS RUMBA32 after upload marlin2.0 firmware
+## MKS RUMBA32 after upload marlin2.0 firmware
  - Connect MKS MINI12864 V2.1
  [8_test_ok](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/8_test_ok.png "8_test_ok")
  
-## How to connect pronterface by usb
+# How to connect pronterface by usb
  - When after upload firmware, we look like this
  [9_usb_not_com](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/9_usb_not_com.png "9_usb_not_com")
  - We need update COM drive and use SSTM32 virtual serial port
@@ -51,13 +50,13 @@ MKS RUMBA32 build and upload marlin2.0 can use platformio, how to do it? Please 
  - Connet pronterface test
  [12_connet_pc_ok](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/12_connet_pc_ok.png "12_connet_pc_ok")
  
-## How to update marlin2.0 firmware.bin file
+# How to update marlin2.0 firmware.bin file
  - Copy firmware.bin file to update firmware bin file path
  [13_copy_firmware_bin](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/13_copy_firmware_bin.png "13_copy_firmware_bin")
  - Run Upload.bat(MKS RUMBA32 need enter DFU mode)
  [14_update_firmware_bin_flie](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/14_update_firmware_bin_flie.png "14_update_firmware_bin_flie")
 
-## How to buy the MKS RUMBA32
+# How to buy the MKS RUMBA32
  - Link：https://www.aliexpress.com/item/4000717327779.html?spm=2114.12010612.8148356.19.86d51141BPaqTo
  [MKS_RUMBA32](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/Picture/MKS_RUMBA32.png "MKS_RUMBA32")
 
