@@ -17,7 +17,8 @@
 # Board wiring diagram
 ![MKS RUMBA32 WIRING](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/hardware/Image/MKS_RUMBA32_Wiring.png)
 # Firmware
-
+- You can download RUMBA32 path marlin2.0, How to build and upload.[click here](https://github.com/makerbase-mks/MKS-RUMBA32/wiki/How-to-upload-marlin-firmware)
+- Aus3d firmware.[click here](https://github.com/MKFirmware/MK4duo)
 # Note
 - Board power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
 - Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
