@@ -9,13 +9,13 @@
  - Support platformio build and upload firmware online...
  
 # Board display
-
+![MKS RUMBA32](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/hardware/Image/MKS_RUMBA32.png)
 # Dimensions
-
+![MKS RUMBA32 SIZE](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/hardware/Image/MKS_RUMBA32_Size.png)
 # Pin
-
+![MKS RUMBA32 PIN](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/hardware/Image/MKS_RUMBA32_Pin.png)
 # Board wiring diagram
-
+![MKS RUMBA32 WIRING](https://github.com/makerbase-mks/MKS-RUMBA32/blob/master/hardware/Image/MKS_RUMBA32_Wiring.png)
 # Firmware
 
 # Note
